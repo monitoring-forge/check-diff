@@ -25,5 +25,5 @@ require (
 	github.com/mackerelio/golib v1.2.2
 	github.com/monitoring-forge/flagrun v0.0.11
 	github.com/monitoring-forge/saferio v0.0.4
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
