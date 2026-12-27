@@ -9,7 +9,7 @@ require (
 
 require (
 	github.com/cubicdaiya/gonp v1.0.4
-	github.com/itchyny/gojq v0.12.20
+	github.com/itchyny/gojq v0.12.21
 	github.com/stretchr/testify v1.12.1
 )
 
