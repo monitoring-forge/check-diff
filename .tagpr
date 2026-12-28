@@ -76,6 +76,7 @@
 #       Cannot be used with calendarVersioning.
 #
 [tagpr]
+	release = draft
 	vPrefix = true
 	releaseBranch = master
 	versionFile = Makefile
