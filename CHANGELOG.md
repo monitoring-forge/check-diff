@@ -1,5 +1,17 @@
 # Changelog
 
+## [v0.0.11](https://github.com/monitoring-forge/check-diff/compare/v0.0.10...v0.0.11) - 2026-12-28
+
+- ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/check-diff/pull/42
+- go: bump the dependencies group with 3 updates by @dependabot[bot] in https://github.com/monitoring-forge/check-diff/pull/43
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/check-diff/pull/45
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/check-diff/pull/49
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-diff/pull/46
+- ci: bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the dependencies group across 1 directory by @dependabot[bot] in https://github.com/monitoring-forge/check-diff/pull/50
+- go: bump github.com/itchyny/gojq from 0.12.20 to 0.12.21 in the dependencies group across 1 directory by @dependabot[bot] in https://github.com/monitoring-forge/check-diff/pull/51
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/check-diff/pull/52
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/check-diff/pull/53
+
 ## [v0.0.10](https://github.com/monitoring-forge/check-diff/compare/v0.0.9...v0.0.10) - 2026-11-11
 
 - Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-diff/pull/27
